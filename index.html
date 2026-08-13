@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exact Division App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+        <div class="header">
+            <h1>Exact Division</h1>
+            <p>Divide a number and multiply the result back exactly.</p>
+        </div>
+
+        <section class="card">
+
+            <div class="input-group">
+                <label for="originalNumber">Original Number</label>
+                <input
+                    type="number"
+                    id="originalNumber"
+                    placeholder="e.g. 10"
+                    step="any"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="divisor">Divide By</label>
+                <input
+                    type="number"
+                    id="divisor"
+                    placeholder="e.g. 3"
+                    step="any"
+                >
+            </div>
+
+            <button id="calculateBtn" class="primary-btn">
+                Calculate
+            </button>
+
+            <div id="error" class="error"></div>
+
+            <div id="divisionSection" class="result-section hidden">
+                <div class="section-title">Division</div>
+
+                <div id="divisionExpression" class="expression"></div>
+
+                <div class="equals">=</div>
+
+                <div id="decimalResult" class="result-value"></div>
+
+                <div id="fractionResult" class="fraction"></div>
+            </div>
+
+            <div id="multiplySection" class="result-section hidden">
+
+                <div class="section-title">Multiply Back</div>
+
+                <div id="multiplyExpression" class="expression"></div>
+
+                <button id="multiplyBtn" class="secondary-btn">
+                    Multiply Back
+                </button>
+
+                <div id="finalResultBox" class="final-box hidden">
+                    <div class="final-label">Final Result</div>
+
+                    <div id="finalResult" class="final-result"></div>
+
+                    <div id="status" class="status"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="explanation" class="explanation hidden">
+            <h2>How it works</h2>
+
+            <div id="explanationContent"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
